@@ -1583,6 +1583,32 @@
       ],
       "published": "2026-12-15+01:00",
       "url": "https://ted.europa.eu/en/notice/-/detail/868657-2026"
+    },
+    {
+      "source": "TED (EU)",
+      "id": "ted-871403-2026",
+      "title": "Belgium – Műszaki vizsgálati és elemzési szolgáltatások – AWV/VW/2026/6 - Het uitvoeren van visuele inspecties en niet-destructieve stabiliteitsmetingen in Vlaanderen",
+      "buyer": [
+        "Vlaamse Overheid"
+      ],
+      "country": [
+        "BEL"
+      ],
+      "published": "2026-12-16+01:00",
+      "url": "https://ted.europa.eu/en/notice/-/detail/871403-2026"
+    },
+    {
+      "source": "TED (EU)",
+      "id": "ted-872104-2026",
+      "title": "Németország – CNC (számítógépes számjegy) vezérlésű eszterga – Tandem-Unterflur-Radsatz-Drehmaschine (URD) für das Werk Düsseldorf, DB Regio AG",
+      "buyer": [
+        "DB Regio AG (Bukr 12)"
+      ],
+      "country": [
+        "DEU"
+      ],
+      "published": "2026-12-16+01:00",
+      "url": "https://ted.europa.eu/en/notice/-/detail/872104-2026"
     }
   ]
 }
